@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\drs018\\source\\repos\\angular-python\\backend\\BackendNet.csproj": {}
+    "C:\\Users\\sofia\\Documents\\GitHub\\Angular-DotNet\\backend\\BackendNet.csproj": {}
   },
   "projects": {
-    "C:\\Users\\drs018\\source\\repos\\angular-python\\backend\\BackendNet.csproj": {
+    "C:\\Users\\sofia\\Documents\\GitHub\\Angular-DotNet\\backend\\BackendNet.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\drs018\\source\\repos\\angular-python\\backend\\BackendNet.csproj",
+        "projectUniqueName": "C:\\Users\\sofia\\Documents\\GitHub\\Angular-DotNet\\backend\\BackendNet.csproj",
         "projectName": "BackendNet",
-        "projectPath": "C:\\Users\\drs018\\source\\repos\\angular-python\\backend\\BackendNet.csproj",
-        "packagesPath": "C:\\Users\\drs018\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\drs018\\source\\repos\\angular-python\\backend\\obj\\",
+        "projectPath": "C:\\Users\\sofia\\Documents\\GitHub\\Angular-DotNet\\backend\\BackendNet.csproj",
+        "packagesPath": "C:\\Users\\sofia\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\sofia\\Documents\\GitHub\\Angular-DotNet\\backend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\drs018\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\sofia\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
